@@ -254,6 +254,7 @@ Skills from other authors, in the same open `SKILL.md` format, that Muse-style a
 
 | Skill | Description |
 |-------|-------------|
+| [healthvietnam](https://github.com/healthvietnam/healthvietnam.com) | 5 installable `SKILL.md` clinical and nutrition skills backed by a zero-auth Streamable HTTP MCP server (`https://healthvietnam.com/mcp`), 16 core WHO Asia-Pacific clinical calculators (41 web tools), and a 15-language directory. CC BY 4.0. |
 | [sparkbtcbot](https://github.com/echennells/sparkbtcbot) | Give an agent its own self-custodial Bitcoin wallet on the Spark L2: receive and pay over Lightning and Spark, pay L402 paywalls, move BTKN tokens, and buy gift cards with a confirm-before-buy step. Encrypted seed, amount and fee caps, a daily spend budget, an outbound allowlist, payment dedup, and a unilateral-exit backup. MIT. [Demo video](https://x.com/sparkbtcbot/status/2104971010475012423) |
 
 ## Contributing
